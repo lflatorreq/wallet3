@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alke Wallet - Últimos Movimientos</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <style>
+    body { padding-top: 60px; background-color: #f1f3f5; }
+    .container-custom { max-width: 500px; margin: 0 auto; }
+  </style>
+</head>
+<body>
+  <div class="container container-custom">
+    <div class="card p-4 shadow-lg rounded bg-white">
+      <h2>Últimos Movimientos</h2>
+      <p class="text-muted">Historial reciente de tu cuenta</p>
+
+      <div class="alert alert-secondary py-2 my-3 text-center">
+        Saldo en cuenta: <strong id="transactionBalance" class="text-success">$0</strong>
+      </div>
+
+      <ul class="list-group mb-4">
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          Compra en línea (Tienda)
+          <span class="badge badge-danger badge-pill">-$5,550.00</span>
+        </li>
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          Depósito por Ventanilla
+          <span class="badge badge-success badge-pill">+$10,500.00</span>
+        </li>
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          Transferencia Recibida (Jane Smith)
+          <span class="badge badge-success badge-pill">+$7,575.00</span>
+        </li>
+      </ul>
+
+      <a href="menu.html" class="btn btn-secondary btn-block">Volver al Menú Principal</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
